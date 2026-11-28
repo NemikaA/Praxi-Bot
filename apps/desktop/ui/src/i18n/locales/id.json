@@ -3989,7 +3989,7 @@
       "stalled": "Gambar berhenti diperbarui."
     },
     "approvalsWaiting": "{{count}} item menunggu keputusanmu. Putuskan di bawah atau di obrolan.",
-    "backToChat": "Back",
+    "backToChat": "Kembali ke obrolan",
     "captureTab": "Tangkap tombol Tab",
     "chat": {
       "button": "Obrolan",
@@ -4000,7 +4000,7 @@
       "title": "Obrolan dengan bot",
       "working": "Bot sedang bekerja…"
     },
-    "checkingTargets": "Checking for screens…",
+    "checkingTargets": "Mencari layar…",
     "clearForeignPause": "Hapus jeda milik {{owner}}",
     "clearPauseAction": "Hapus jeda",
     "connectionLost": "Koneksi ke layar terputus. Menyambung ulang…",
@@ -4010,34 +4010,34 @@
       "watching": "Kamu hanya menonton"
     },
     "doneAction": "Saya selesai",
-    "emergencyStop": "Stop bots",
+    "emergencyStop": "Hentikan semua bot",
     "emergencyStopHint": "Setiap bot langsung berhenti dari apa yang sedang dikerjakannya.",
     "errors": {
-      "generic": "The request failed. Check the connection and try again.",
+      "generic": "Itu tidak berhasil. Periksa koneksi lalu coba lagi.",
       "network": "Koneksi ke layar terputus. Periksa jaringanmu lalu coba lagi.",
       "pause_changed": "Status kendali berubah. Periksa layar lalu coba lagi.",
       "recover_failed": "Tidak bisa memulihkan kendali. Coba lagi.",
       "release_failed": "Tidak bisa mengembalikan kendali. Bot tetap dijeda; coba “Saya selesai” sekali lagi.",
       "release_interrupted": "Pengambilalihan terputus sebelum pengembalian selesai. Hapus jeda agar bot melanjutkan, atau ambil kendali lagi.",
-      "release_unconfirmed": "The background service still reports your takeover as active. Try “I'm done” again.",
+      "release_unconfirmed": "Layanan lokal masih mengira kamu yang mengendalikan layar. Tekan “Saya selesai” lagi.",
       "server_restarting": "Server mungkin sedang memulai ulang. Coba lagi setelah server kembali online.",
       "takeover_failed": "Tidak bisa mengambil kendali. Coba lagi.",
       "timeout": "Layar tidak mulai tepat waktu.",
-      "too_many_streams": "This connection has too many open streams. Close another stream and try again.",
+      "too_many_streams": "Terlalu banyak tampilan langsung yang terbuka di tautan ini. Tutup salah satunya lalu coba lagi.",
       "unauthorized": "Sesimu tidak lagi diizinkan. Sambungkan ulang ke komputer ini.",
       "view_quota": "Server memiliki terlalu banyak sesi layar. Tutup penampil yang tidak dipakai atau coba lagi sebentar lagi."
     },
     "expand": "Buka penampil besar",
     "focusTrapHint": "Keyboard diarahkan ke layar. Tekan Shift+Esc untuk keluar.",
     "globalPauseNotice": "Mengambil kendali atau menjeda berlaku untuk semua bot.",
-    "handBackAction": "Hand back",
+    "handBackAction": "Kembalikan ke bot",
     "infoPanel": "Info bot",
     "interactive": "Interaktif",
     "kind": {
       "browser": "Browser",
       "desktop": "Desktop"
     },
-    "loadingPreview": "Loading the first frame…",
+    "loadingPreview": "Memuat gambar pertama…",
     "noScreen": {
       "desktop_off": "kendali desktop dimatikan",
       "no_display": "tidak ada layar yang tersedia",
@@ -4067,14 +4067,14 @@
       "wait": "Server masih memeriksa layarnya. Tunggu beberapa detik lalu muat ulang.",
       "wayland": "Ganti desktop server ke sesi X11, lalu buka layar lagi."
     },
-    "noTargets": "No screen targets reported yet.",
+    "noTargets": "Belum ada layar untuk ditampilkan.",
     "openScreen": "Buka layar",
     "otherOwner": "Dikendalikan oleh {{owner}}",
     "outcomeHint": "Apa yang sudah kamu selesaikan? (opsional)",
     "outcomes": {
       "application_opened": "Membuka aplikasi",
       "login_completed": "Sudah masuk",
-      "none": "Just finished",
+      "none": "Apa yang kamu lakukan? (opsional)",
       "other": "Langkah lain"
     },
     "panelSummary": {
@@ -4127,7 +4127,7 @@
       "unsupported": "Streaming layar tidak didukung untuk target ini."
     },
     "reconnecting": "Menyambung ulang ke aliran layar…",
-    "refresh": "Refresh targets",
+    "refresh": "Muat ulang daftar layar",
     "releaseFocus": "Lepas keyboard",
     "releaseOnClose": "Menutup akan mengembalikan kendali ke bot terlebih dahulu.",
     "retryDone": "Coba kembalikan lagi",
